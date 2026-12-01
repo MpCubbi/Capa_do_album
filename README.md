@@ -12,7 +12,7 @@ Quero criar uma imagem estilo capa de álbum musical. Nela devo ter o título, m
 
 -Imagem central: Silhueta da estatueta de sísifo carregando a pedra
 
--Fundo: parede dee concreto 
+-Fundo: parede de concreto 
 
 -Selo: Formato circular, palavra: ZELO
 
