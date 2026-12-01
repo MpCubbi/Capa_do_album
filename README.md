@@ -1,1 +1,0 @@
-# Capa_do_-lbum
