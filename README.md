@@ -1,5 +1,7 @@
 # Processo: Capa do álbum
 
+< img src="tracklist-albúm-senai.png" > 
+
 **-Nota: Surpreendentemente, o resultado entregue pelo primeiro prompt foi o suficiente para o usuário**
 
 Prompt utilizado:
