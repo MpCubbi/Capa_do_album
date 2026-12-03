@@ -1,6 +1,6 @@
 # Processo: Capa do álbum
 
-<img src="./tracklist-album-senai.png" alt="Capa do álbum"> 
+<img src="./tracklist-album-senai.png" width="300" alt="Capa do álbum"> 
 
 **-Nota: Surpreendentemente, o resultado entregue pelo primeiro prompt foi o suficiente para o usuário**
 
